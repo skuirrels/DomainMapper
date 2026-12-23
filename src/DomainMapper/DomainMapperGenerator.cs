@@ -28,20 +28,17 @@ public sealed class DomainMapperGenerator : IIncrementalGenerator
             )
             .WithTrackingName("MapperContracts");
 
-        context.RegisterSourceOutput(
-            mappers,
-            static (productionContext, result) =>
+        context.RegisterSourceOutput(mappers, static (productionContext, result) =>
+        {
+            foreach (var diagnostic in result.Diagnostics)
             {
-                foreach (var diagnostic in result.Diagnostics)
-                {
-                    productionContext.ReportDiagnostic(diagnostic.ToDiagnostic());
-                }
-
-                if (result.Source != null)
-                {
-                    productionContext.AddSource(result.HintName, SourceText.From(result.Source, System.Text.Encoding.UTF8));
-                }
+                productionContext.ReportDiagnostic(diagnostic.ToDiagnostic());
             }
-        );
+
+            if (result.Source != null)
+            {
+                productionContext.AddSource(result.HintName, SourceText.From(result.Source, System.Text.Encoding.UTF8));
+            }
+        });
     }
 }

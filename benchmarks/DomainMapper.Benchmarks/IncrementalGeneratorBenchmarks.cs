@@ -101,8 +101,7 @@ public class IncrementalGeneratorBenchmarks
 
     private static CSharpCompilation BuildCompilation(string name, IEnumerable<SyntaxTree> trees, bool includeProjectionReference)
     {
-        var trustedPlatformAssemblies =
-            ((string?)AppContext.GetData("TRUSTED_PLATFORM_ASSEMBLIES"))?.Split(Path.PathSeparator)
+        var trustedPlatformAssemblies = ((string?)AppContext.GetData("TRUSTED_PLATFORM_ASSEMBLIES"))?.Split(Path.PathSeparator)
             ?? throw new InvalidOperationException("Trusted platform assemblies are unavailable.");
         var references = trustedPlatformAssemblies.Select(path => MetadataReference.CreateFromFile(path)).ToList();
         references.Add(MetadataReference.CreateFromFile(typeof(DomainMapperAttribute).Assembly.Location));

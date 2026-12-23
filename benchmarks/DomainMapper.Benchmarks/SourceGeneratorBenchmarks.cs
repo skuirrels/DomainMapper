@@ -82,8 +82,7 @@ public class SourceGeneratorBenchmarks
     {
         var parseOptions = CSharpParseOptions.Default.WithLanguageVersion(LanguageVersion.Preview);
         var syntaxTree = CSharpSyntaxTree.ParseText(FixtureSource.Replace("__MAPPER_ATTRIBUTE__", mapperAttribute), parseOptions);
-        var trustedPlatformAssemblies =
-            ((string?)AppContext.GetData("TRUSTED_PLATFORM_ASSEMBLIES"))?.Split(Path.PathSeparator)
+        var trustedPlatformAssemblies = ((string?)AppContext.GetData("TRUSTED_PLATFORM_ASSEMBLIES"))?.Split(Path.PathSeparator)
             ?? throw new InvalidOperationException("Trusted platform assemblies are not available");
         var references = trustedPlatformAssemblies.Select(path => MetadataReference.CreateFromFile(path)).ToList();
         references.Add(MetadataReference.CreateFromFile(abstractionsAssemblyPath));

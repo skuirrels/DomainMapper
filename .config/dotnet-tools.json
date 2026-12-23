@@ -7,17 +7,17 @@
       "commands": [
         "xmldoc2md"
       ],
-      "rollForward": false
+      "rollForward": true
     },
     "meziantou.framework.nugetpackagevalidation.tool": {
-      "version": "2.0.7",
+      "version": "2.0.28",
       "commands": [
         "meziantou.validate-nuget-package"
       ],
       "rollForward": false
     },
     "verify.tool": {
-      "version": "0.9.1",
+      "version": "1.0.0",
       "commands": [
         "dotnet-verify"
       ],
@@ -28,10 +28,10 @@
       "commands": [
         "husky"
       ],
-      "rollForward": false
+      "rollForward": true
     },
     "csharpier": {
-      "version": "1.3.0",
+      "version": "1.4.3",
       "commands": [
         "csharpier"
       ],
