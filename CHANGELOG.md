@@ -4,6 +4,8 @@ All notable changes to DomainMapper are recorded here. The project follows seman
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-23
+
 ### Added
 
 - .NET 11 joins the validated consumer target frameworks and SDK hosts. .NET Framework 4.8, .NET 8, .NET 9, and .NET 10 remain supported.
@@ -94,7 +96,8 @@ All notable changes to DomainMapper are recorded here. The project follows seman
 - Compile-time convention mapping for mutable and immutable targets.
 - Target-owned and mapper-owned factories, collection and dictionary mapping, and existing-target updates.
 
-[Unreleased]: https://github.com/skuirrels/DomainMapper/compare/v1.3.0...HEAD
+[Unreleased]: https://github.com/skuirrels/DomainMapper/compare/v1.4.0...HEAD
+[1.4.0]: https://github.com/skuirrels/DomainMapper/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/skuirrels/DomainMapper/compare/v1.2.2...v1.3.0
 [1.2.2]: https://github.com/skuirrels/DomainMapper/compare/v1.2.1...v1.2.2
 [1.2.1]: https://github.com/skuirrels/DomainMapper/compare/v1.2.0...v1.2.1
