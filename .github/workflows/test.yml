@@ -110,6 +110,7 @@ jobs:
       fail-fast: false
       matrix:
         dotnet:
+          - '11.0'
           - '10.0'
           - '9.0'
           - '8.0'
@@ -205,6 +206,12 @@ jobs:
   native-aot:
     needs: package
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        dotnet:
+          - '11.0'
+          - '10.0'
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-dotnet@v6
@@ -216,5 +223,6 @@ jobs:
       - run: >-
           dotnet publish samples/DomainMapper.AotSmoke/DomainMapper.AotSmoke.csproj
           --configuration Release -p:HUSKY=0 -p:TreatWarningsAsErrors=true
+          -p:DomainMapperAotSmokeTargetFramework=net${{ matrix.dotnet }}
           -p:DomainMapperNugetPackageVersion="${{ needs.package.outputs.version }}"
       - run: ./artifacts/publish/DomainMapper.AotSmoke/release/DomainMapper.AotSmoke

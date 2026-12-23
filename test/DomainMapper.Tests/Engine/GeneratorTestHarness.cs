@@ -55,8 +55,7 @@ internal static class GeneratorTestHarness
 
         var assembly = System.Reflection.Assembly.Load(stream.ToArray());
         var type = assembly.GetType(typeName) ?? throw new InvalidOperationException($"Type '{typeName}' was not found.");
-        var method =
-            type.GetMethod(methodName, System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static)
+        var method = type.GetMethod(methodName, System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static)
             ?? throw new InvalidOperationException($"Method '{typeName}.{methodName}' was not found.");
         return (T)(method.Invoke(null, null) ?? throw new InvalidOperationException($"Method '{typeName}.{methodName}' returned null."));
     }
@@ -78,8 +77,7 @@ internal static class GeneratorTestHarness
 
     private static ImmutableArray<MetadataReference> TrustedPlatformReferences()
     {
-        var paths =
-            ((string?)AppContext.GetData("TRUSTED_PLATFORM_ASSEMBLIES"))?.Split(Path.PathSeparator)
+        var paths = ((string?)AppContext.GetData("TRUSTED_PLATFORM_ASSEMBLIES"))?.Split(Path.PathSeparator)
             ?? throw new InvalidOperationException("Trusted platform assemblies are unavailable.");
         return paths.Select(path => MetadataReference.CreateFromFile(path)).ToImmutableArray<MetadataReference>();
     }

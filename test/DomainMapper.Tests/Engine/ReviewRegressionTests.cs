@@ -471,35 +471,35 @@ public sealed class ReviewRegressionTests
     [InlineData(
         "System.Guid",
         """
-            public readonly struct Wrapper
-            {
-                private Wrapper(System.Guid value) => Value = value;
-                public System.Guid Value { get; }
-                public static Wrapper From(System.Guid value) => new(value);
-            }
-            """
+        public readonly struct Wrapper
+        {
+            private Wrapper(System.Guid value) => Value = value;
+            public System.Guid Value { get; }
+            public static Wrapper From(System.Guid value) => new(value);
+        }
+        """
     )]
     [InlineData(
         "int",
         """
-            public readonly struct Wrapper
-            {
-                public readonly int Value;
-                private Wrapper(int value) => Value = value;
-                public static Wrapper From(int value) => new(value);
-            }
-            """
+        public readonly struct Wrapper
+        {
+            public readonly int Value;
+            private Wrapper(int value) => Value = value;
+            public static Wrapper From(int value) => new(value);
+        }
+        """
     )]
     [InlineData(
         "string",
         """
-            public sealed class Wrapper
-            {
-                public Wrapper() { }
-                public Wrapper(string value, bool marker) => Value = value;
-                public string Value { get; } = "";
-            }
-            """
+        public sealed class Wrapper
+        {
+            public Wrapper() { }
+            public Wrapper(string value, bool marker) => Value = value;
+            public string Value { get; } = "";
+        }
+        """
     )]
     public void RejectsParameterlessConstructionThatConsumesNoSourceData(string sourceType, string wrapper)
     {

@@ -336,16 +336,15 @@ public class ComparisonBenchmarkGateTest
         string className,
         string mapOrderExpression,
         string placeExpression = "Factory(ToId(source))"
-    ) =>
-        $$"""
-            partial class {{className}}
-            {
-                public static int MapFlat(int source) => source;
-                public static int MapOrder(int source) => {{mapOrderExpression}};
-                public static void UpdateFlat(int source, int target) { }
-                public static int Place(int source) => {{placeExpression}};
-                public static int MapId(int source) => ToId(source);
-                private static int MapLine(int source) => source;
-            }
-            """;
+    ) => $$"""
+        partial class {{className}}
+        {
+            public static int MapFlat(int source) => source;
+            public static int MapOrder(int source) => {{mapOrderExpression}};
+            public static void UpdateFlat(int source, int target) { }
+            public static int Place(int source) => {{placeExpression}};
+            public static int MapId(int source) => ToId(source);
+            private static int MapLine(int source) => source;
+        }
+        """;
 }
