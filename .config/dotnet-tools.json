@@ -7,7 +7,7 @@
       "commands": [
         "xmldoc2md"
       ],
-      "rollForward": false
+      "rollForward": true
     },
     "meziantou.framework.nugetpackagevalidation.tool": {
       "version": "2.0.28",
@@ -28,7 +28,7 @@
       "commands": [
         "husky"
       ],
-      "rollForward": false
+      "rollForward": true
     },
     "csharpier": {
       "version": "1.4.3",
