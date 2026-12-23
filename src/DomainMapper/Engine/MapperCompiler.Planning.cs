@@ -256,13 +256,12 @@ internal sealed partial class MapperCompiler
 
             if (behavior == 2)
             {
-                value =
-                    ConvertExpression(
-                        nonNullableSource,
-                        targetMemberType,
-                        $"({sourceValueExpression} ?? throw new global::System.InvalidOperationException(\"Source member for '{Escape(targetMemberName)}' cannot be null.\"))",
-                        context
-                    ) ?? string.Empty;
+                value = ConvertExpression(
+                    nonNullableSource,
+                    targetMemberType,
+                    $"({sourceValueExpression} ?? throw new global::System.InvalidOperationException(\"Source member for '{Escape(targetMemberName)}' cannot be null.\"))",
+                    context
+                ) ?? string.Empty;
                 return value.Length > 0;
             }
 

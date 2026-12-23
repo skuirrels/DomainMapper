@@ -4,6 +4,10 @@ All notable changes to DomainMapper are recorded here. The project follows seman
 
 ## [Unreleased]
 
+### Added
+
+- .NET 11 joins the validated consumer target frameworks and SDK hosts. .NET Framework 4.8, .NET 8, .NET 9, and .NET 10 remain supported.
+
 ## [1.3.0] - 2026-09-05
 
 ### Added
