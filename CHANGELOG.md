@@ -4,6 +4,12 @@ All notable changes to DomainMapper are recorded here. The project follows seman
 
 ## [Unreleased]
 
+## [1.4.1] - 2026-12-24
+
+### Changed
+
+- Maintenance release with no functional changes to the packages. The documentation site dependencies are updated.
+
 ## [1.4.0] - 2026-12-23
 
 ### Added
@@ -96,7 +102,8 @@ All notable changes to DomainMapper are recorded here. The project follows seman
 - Compile-time convention mapping for mutable and immutable targets.
 - Target-owned and mapper-owned factories, collection and dictionary mapping, and existing-target updates.
 
-[Unreleased]: https://github.com/skuirrels/DomainMapper/compare/v1.4.0...HEAD
+[Unreleased]: https://github.com/skuirrels/DomainMapper/compare/v1.4.1...HEAD
+[1.4.1]: https://github.com/skuirrels/DomainMapper/compare/v1.4.0...v1.4.1
 [1.4.0]: https://github.com/skuirrels/DomainMapper/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/skuirrels/DomainMapper/compare/v1.2.2...v1.3.0
 [1.2.2]: https://github.com/skuirrels/DomainMapper/compare/v1.2.1...v1.2.2

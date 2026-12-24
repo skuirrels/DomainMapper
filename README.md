@@ -7,12 +7,12 @@
 
 DomainMapper is a small compile-time mapper for .NET with a domain-driven design bias. Its source generator emits direct C# and does not use runtime reflection. Version `1.4` adds validated .NET 11 support. DomainMapper routes nested values through declared sibling mappings, lifts nullable value types, maps enum pairs by name, binds additional parameters to constructors, and warns when a target factory is bypassed, while retaining domain-owned constructors and factories.
 
-## Version 1.4.0
+## Version 1.4.1
 
 Install DomainMapper from NuGet with:
 
 ```bash
-dotnet add package DomainMapper --version 1.4.0
+dotnet add package DomainMapper --version 1.4.1
 ```
 
 ## Domain-first mapping
